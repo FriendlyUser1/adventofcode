@@ -1,6 +1,5 @@
 import { readFileSync } from "node:fs";
 const instructions = readFileSync("./input.txt", "utf-8").split("");
-// const instructions = "roygbvroygbvroygbv".split("");
 
 const cycle = "roygbv".split("");
 
